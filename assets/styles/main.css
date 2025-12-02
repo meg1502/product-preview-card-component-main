@@ -1,0 +1,132 @@
+:root {
+    --color-black: #1c232b;
+    --color-grey: #6c7289;
+    --color-cream: #f2eae2;
+    --color-green-700: #1a4032;
+    --color-green-500: #3D8168;
+    --font-fraunces: "Fraunces", serif;
+    --font-montserrat: "Montserrat", sans-serif;
+    --space-500: 4rem;
+    --space-400: 3.2rem;
+    --space-300: 2.4rem;
+    --space-200: 1.6rem;
+    --space-100: 0.8rem;
+    --space-50: 0.4rem;
+}
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+.text-preset-1 {
+    font-family: var(--font-fraunces);
+    font-weight: 700;
+    font-size: 3.2rem;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.text-preset-2 {
+    font-family: var(--font-montserrat);
+    font-weight: 700;
+    font-size: 1.4rem;
+    line-height: 1.1;
+    letter-spacing: 0;
+}
+
+.text-preset-3 {
+    font-family: var(--font-montserrat);
+    font-weight: 500;
+    font-size: 1.4rem;
+    line-height: 1.6;
+    letter-spacing: 0;
+}
+
+.text-preset-4 {
+    font-family: var(--font-montserrat);
+    font-weight: 500;
+    font-size: 1.2rem;
+    line-height: 1.2;
+    letter-spacing: 0.5rem;
+}
+
+.text-preset-5 {
+    font-family: var(--font-montserrat);
+    font-weight: 500;
+    font-size: 1.3rem;
+    line-height: 1.2;
+    letter-spacing: 0;
+    text-decoration: line-through;
+}
+
+body {
+    background-color: var(--color-cream);
+    padding: var(--space-50);
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card {
+    background-color: white;
+    max-width: 100%;
+    overflow: hidden;
+    display: grid;
+    border-radius: 1rem;
+    grid-template-columns: 1fr;
+}
+
+.product-image img {
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.product-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: var(--space-200);
+    color: var(--color-grey);
+}
+
+.product-title {
+    color: var(--color-black);
+}
+
+.product-pricing {
+    margin: var(--space-200) 0;
+}
+
+.product-price-current {
+    color: var(--color-green-500);
+    margin-right: var(--space-200);
+}
+
+.add-to-cart {
+    background-color: var(--color-green-500);
+    color: white;
+    padding: var(--space-200) var(--space-400);
+    border-radius: 1rem;
+    border: none;
+    transition: background-color 0.5s ease-out;
+    margin-top: var(--space-100);
+}
+
+.add-to-cart:hover {
+    background-color: var(--color-green-700);
+    cursor: pointer;
+}
+
+.btn-icon-cart {
+    margin-right: var(--space-100);
+}
+
+@media screen and (min-width: 600px) {
+    .product-card {
+        grid-template-columns: 1fr 1fr;
+        width: 600px;
+        height: 450px;
+    }
+}
